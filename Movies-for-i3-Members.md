@@ -1,6 +1,3 @@
-# Movies for i3 Members
-
-
 ## Knowing the Self (“Who?”)
 
 Inside Out
