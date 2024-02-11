@@ -11,11 +11,11 @@ Pay It Forward
 
 Good Will Hunting
 
-https://www.reddit.com/r/contagiouslaughter/
-
 Equilibrium
 
 I Am Sam
+
+https://www.reddit.com/r/contagiouslaughter/
 
 ## Curiosity to Create ("How"?)
 
