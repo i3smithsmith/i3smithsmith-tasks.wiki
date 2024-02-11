@@ -21,7 +21,7 @@ Reasoning: I've spoken with JeremyG and I understand the challenge experienced d
 
 Thank you Jeremy and Jim for expressing that there was a conflict and offering i3 membership an opportunity to improve our process - and 'awareness of available process' to handle these situations.
 
-This was an instance when the hosting member(s) should have been well-received by the guest; to be revoking hosting.
+This was an instance when the hosting member should have been well-received by the guest; to be revoking hosting.
 
 Should that effort fail,
 
