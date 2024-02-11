@@ -34,18 +34,25 @@ To my knowledge there's no well-defined process for paper-trailing a revocation 
 The **acceptability** of the removal of a guest who is non-receptive to less- confrontational communication is covered under 'Bylaws - Guests 5':
 
 <pre>
-A [...] guest who behaves inappropriately
- (including but not limited to violation of these rules or the bylaws)
-may be asked to leave by another member.
+A [...] guest who behaves 
+inappropriately (including but
+ not limited to violation of these 
+rules or the bylaws) may be asked
+ to leave by another member.
 [...] 
-It may be difficult or uncomfortable to ask someone to change their behavior
- – please feel free to contact a Member Advocate or Board Member.
+It may be difficult or uncomfortable
+ to ask someone to change their 
+behavior
+ – please feel free to contact a 
+Member Advocate or Board Member.
 </pre>
 
 and also 'Bylaws - Safety 6':
 
 <pre>
-Members must not allow unsafe practices by any guest or other member.
+Members must not allow unsafe 
+practices by any guest or other 
+member.
 </pre>
 
 and 'Bylaws - Guests 3.2, 3.3, 3.4'
@@ -54,10 +61,13 @@ and 'Bylaws - Guests 3.2, 3.3, 3.4'
 
  3.2 Signing the log with each guest
  
- 3.3 Making sure guests understand the guidelines under which we operate
+ 3.3 Making sure guests understand
+ the guidelines under which we operate
  
- 3.4 The behavior and safety of the guest, in addition to the cleanliness and security
- of the space and its property.
+ 3.4 The behavior and safety of the
+ guest, in addition to the cleanliness
+ and security if the space and its 
+ property.
 </pre>
 
 ***
