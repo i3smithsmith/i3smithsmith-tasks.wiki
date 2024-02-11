@@ -2,6 +2,69 @@ This is in response to the Slack message posted here:
 
 <img src="https://raw.githubusercontent.com/i3smithsmith/i3smithsmith-tasks/main/static/img/i3.slack.asktheboard.20240211.png" width="40%" alt="There are some people who are making no attempt to become members, but instead are choosing to be perpetual guests.">
 
+Conclusions first:
+
+A. Each of us has the Self-authority to host, or not; (to define boundaries, or not; to speak, or not.)
+
+This is the agreement we make (and awareness we claim) by being members at i3.
+
+B. If there is discomfort, know that you are obligated to express yourself to disallow unsafe behavior.
+
+This is our agreement under 'Safety 6': "Members must must not allow unsafe practices."
+
+C. The "guest hosting hand-off process" should be more clearly defined (and enforced [digitalization?]) in order to prevent ambiguity and preserve the 'authority of invitation' to a hosted guest.
+
+
+***
+
+Reasoning: I've spoken with JeremyG and I understand the challenge experienced during this interaction. I know and respect JimC, and if he's concerned about safety - the concern is warranted. 🙂
+
+Thank you Jeremy and Jim for expressing that there was a conflict and offering i3 membership an opportunity to improve our process - and 'awareness of available process' to handle these situations.
+
+This was an instance when the hosting member(s) should have been well-received by the guest; to be revoking hosting.
+
+Should that effort fail,
+
+ANY member can (and should, comfortably) express to any guest (or member) "I'm unable to accept how you're using the Space unsafely, and you must leave."
+
+If this is expressed from the guest's host, the guest must receive this message and must leave.
+
+To my knowledge there's no well-defined process for paper-trailing a revocation of a guest sign-in. That said, asking a guest to leave supersedes a guest sign-in. To revoke hosting: "You're no longer my guest, please leave". If it were me, I'd cross out the log and timestamp it.
+
+The **acceptability** of the removal of a guest who is non-receptive to less- confrontational communication is covered under 'Bylaws - Guests 5':
+
+<pre>
+A [...] guest who behaves inappropriately
+ (including but not limited to violation of these rules or the bylaws)
+may be asked to leave by another member.
+[...] 
+It may be difficult or uncomfortable to ask someone to change their behavior
+ – please feel free to contact a Member Advocate or Board Member.
+</pre>
+
+and also 'Bylaws - Safety 6':
+
+<pre>
+Members must not allow unsafe practices by any guest or other member.
+</pre>
+
+and 'Bylaws - Guests 3.2, 3.3, 3.4'
+
+<pre>[Members hosting are responsible for:]
+
+ 3.2 Signing the log with each guest
+ 
+ 3.3 Making sure guests understand the guidelines under which we operate
+ 
+ 3.4 The behavior and safety of the guest, in addition to the cleanliness and security
+ of the space and its property.
+</pre>
+
+***
+
+First response; before context was provided beyond the initial message:
+
+
 Dear Mommy Daddy directors :smile: and membership,
 
   Expressing one's Self to the board/members and (implicitly) requesting guidance is always acceptable. Even when the expression is done in a way that taxes, we can choose to frame the complaint in an ideally healthy way.
