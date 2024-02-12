@@ -1,3 +1,3 @@
 Who Dis?
 
-  This is the Wiki.
+  The i3smithsmith-tasks Wiki. 🎵🕺🎉
