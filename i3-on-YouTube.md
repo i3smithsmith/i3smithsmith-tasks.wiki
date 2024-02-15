@@ -7,3 +7,5 @@
 [i3 Detroit - Maker Faire Detroit, The Henry Ford](https://www.youtube.com/watch?v=k95MsJHs9SY)
 
 [Workspace for Michigan Makers: i3 Detroit - Maker Faire](https://www.youtube.com/watch?v=xcHMYvuPYGs)
+
+https://youtu.be/rCJMt0CDYes
