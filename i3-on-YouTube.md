@@ -1,5 +1,7 @@
 🎬 YouTube links
 
+[i3Detroit Official](https://youtube.com/@i3Detroit) ☀️
+
 [What is i3 Detroit - Oakland County Times](https://www.youtube.com/watch?v=jbvjuV7u73s)
 
 [No judgment here: i3 Detroit makes cutting edge tech commonplace - PBS NewsHour Student Reporting Labs](https://www.youtube.com/watch?v=0quiD25ts3Q)
